@@ -116,7 +116,7 @@ img,svg{display:block;max-width:100%}
   position:absolute;top:0;left:21%;width:58%;text-align:center;
   opacity:0;pointer-events:none;filter:blur(11px);
   transform:translateX(calc(var(--d) * 95%)) scale(.86);
-  transition:opacity .62s ease,filter .62s ease,transform .68s cubic-bezier(.22,.61,.36,1);
+  transition:opacity .42s ease,filter .42s ease,transform .46s cubic-bezier(.22,.61,.36,1);
   will-change:transform,opacity;
 }
 .slide.is-near{opacity:.16;pointer-events:auto;cursor:pointer;user-select:none}
@@ -142,7 +142,7 @@ img,svg{display:block;max-width:100%}
 .dot-btn.is-on{background:rgba(31,104,124,.22)}
 .dot-btn.is-on::after{
   content:"";position:absolute;inset:0;background:var(--teal);
-  transform-origin:left;animation:fill 4.2s linear forwards;
+  transform-origin:left;animation:fill 3.4s linear forwards;
 }
 @keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
@@ -397,7 +397,7 @@ img,svg{display:block;max-width:100%}
       d: '그렇게 생각해봤다면, 이유는 그걸로 충분합니다.' }
   ];
 
-  var SPAN = 4200, LEN = ITEMS.length, HALF = Math.floor(LEN / 2);
+  var SPAN = 3400, LEN = ITEMS.length, HALF = Math.floor(LEN / 2);
   var track = band.querySelector('.track');
   var nav = band.querySelector('.qnav');
   var i = 0, timer = null, paused = false;
